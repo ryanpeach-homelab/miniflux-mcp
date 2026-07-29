@@ -51,7 +51,7 @@ jobs:
       uses: docker/build-push-action@v7
       with:
         context: .
-        push: true
+        push: false
         build-args: |
           VERSION=${{ steps.build-info.outputs.version }}
           REVISION=${{ steps.build-info.outputs.revision }}
